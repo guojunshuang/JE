@@ -1,0 +1,2 @@
+month	Jan.	Feb.	Mar.	Apr.	May.	Jun.	Jul.	Aug.	Sep.	Oct.	Nov.	Dec.
+incidence	38	56	110	170	928	6490	30804	38456	8656	1704	224	78

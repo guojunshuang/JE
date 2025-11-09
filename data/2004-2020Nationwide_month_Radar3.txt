@@ -1,0 +1,2 @@
+month	Jan.	Feb.	Mar.	Apr.	May.	Jun.	Jul.	Aug.	Sep.	Oct.	Nov.	Dec.
+incidence_rate	0.0439	0.0955	0.1115	0.2257	1.275	6.8422	32.1003	43.889	9.4747	1.6794	0.2231	0.0785

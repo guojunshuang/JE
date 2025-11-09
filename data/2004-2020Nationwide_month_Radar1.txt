@@ -1,0 +1,2 @@
+month	Jan.	Feb.	Mar.	Apr.	May.	Jun.	Jul.	Aug.	Sep.	Oct.	Nov.	Dec.
+death	4	4	2	4	42	320	1124	1752	600	160	32	10

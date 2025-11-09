@@ -1,0 +1,2 @@
+month	Jan.	Feb.	Mar.	Apr.	May.	Jun.	Jul.	Aug.	Sep.	Oct.	Nov.	Dec.
+death_rate	0.003	0.0174	0.0148	0.0176	0.0407	0.354	1.2319	2.1501	0.8119	0.2052	0.092	0.0087
